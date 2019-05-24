@@ -2,8 +2,8 @@
 
 ## Team structure and roles 
 + Wei Wan u6642209 - team leader, help page code, the main builder
-+ Yilin Li u6508701 - note taker, documentation checker, test function, side builder
-
++ Yilin Li u6508701 - note taker, documentation checker, test function, side builder 
++
 ## App Overview 
 
 _Add a paragraph the gives a summary of the app you implemented. Include a small screen shot here._
@@ -20,21 +20,5 @@ _Add a paragraph the gives a summary of the app you implemented. Include a small
 
 ## Statement of Originality
 
-I Wei Wan declare that everything I have submitted in this
+I Wei Wan u6642209 declare that everything I have submitted in this
 assignment is entirely my own work, with exceptions given below.
-
-I Yilin Li declare that everything I have submitted in this
-assignment is entirely my own work, with exceptions given below.
-
-
-### Inspiration
-
-_add references from where you obtained the idea form the app and ideas about aspects of the app_
-
-### Code
-
-_reference all the code or ideas for code from other sources_
-
-### Assets 
-
-_this includes images, sounds, etc._
